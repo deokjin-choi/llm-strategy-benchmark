@@ -10,10 +10,12 @@ The associated manuscript is *A Framework for Evaluating Decision Sensitivity in
 
 - Six historically grounded R&D scenarios, each with a fixed dilemma and a closed strategy menu.
 - Two firm-identity framings: **Generic** (unnamed firm) and **Specific** (Tesla).
-- Four context variants on top of a base prompt: competition, constraint, opportunity, and numerical perturbation.
+- Three context variants on top of a base prompt: constraint, opportunity, and numerical perturbation.
 - Repeated inference across open-weight models and temperatures (`0.0`, `0.7`).
 - Metrics for context shift, firm-identity shift, context–identity moderation, and matched-choice rationale divergence.
-- A four-step, human-gated audit protocol assembled from those axes.
+- A five-step, human-gated audit protocol assembled from those axes.
+
+With the competition variant excluded, the experiment runs 326,400 prompts: five models, two temperatures, six scenarios, two firm identities, a base prompt and three context variants, every subset of context blocks, and 30 repeats. Of these, 317,274 completed without a parse error.
 
 ## Repository layout
 
