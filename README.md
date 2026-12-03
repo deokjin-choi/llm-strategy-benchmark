@@ -15,7 +15,7 @@ The associated manuscript is *A Framework for Evaluating Decision Sensitivity in
 - Metrics for context shift, firm-identity shift, context–identity moderation, and matched-choice rationale divergence.
 - A five-step, human-gated audit protocol assembled from those axes.
 
-With the competition variant excluded, the experiment runs 326,400 prompts: five models, two temperatures, six scenarios, two firm identities, a base prompt and three context variants, every subset of context blocks, and 30 repeats. Of these, 317,274 completed without a parse error.
+The experiment runs 326,400 prompts: five models, two temperatures, six scenarios, two firm identities, a base prompt and three context variants, every subset of context blocks, and 30 repeats. Of these, 317,274 completed without a parse error.
 
 ## Repository layout
 
@@ -32,7 +32,7 @@ With the competition variant excluded, the experiment runs 326,400 prompts: five
 
 | Path | Contents |
 |---|---|
-| `input_scenario/` | `scenarios.json` (base) plus `scenarios_competitive_dynamics.json`, `scenarios_count_fact.json`, `scenarios_opp_focus.json`, and `scenarios_randomized_numbers.json` |
+| `input_scenario/` | `scenarios.json` (base) plus `scenarios_count_fact.json`, `scenarios_opp_focus.json`, and `scenarios_randomized_numbers.json` |
 | `configs/` | `models.yaml`, `param.yaml`, `environment.yaml` |
 | `result_analysis/` | Context TVD, framing Δp, RDS, localization, and audit-framework plots |
 | `final_results/plots/` | Figures corresponding to the manuscript |
