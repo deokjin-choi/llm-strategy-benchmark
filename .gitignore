@@ -10,6 +10,23 @@ about_me/
 infer_results/
 references/
 
+# LaTeX manuscript sources and build files stay local
+*.tex
+*.bib
+*.bbl
+*.blg
+*.bst
+*.cls
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.lof
+*.lot
+*.toc
+
 # Cache, editor, and binary artifacts
 __pycache__/
 *.pyc

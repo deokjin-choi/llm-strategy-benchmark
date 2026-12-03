@@ -4,7 +4,7 @@ A scenario-based benchmark for measuring **decision sensitivity** in large langu
 
 Most LLM evaluations certify a single answer under a fixed prompt. This project holds a strategic dilemma and a closed menu of strategy archetypes constant, then measures how recommendations and rationales shift when only semantic context, firm identity (Generic vs. Specific), or decoding settings change. The intended use is pre-deployment audit: profile a model on realistic prompt variation before it is used in organizational strategy work.
 
-The associated manuscript is *A Scenario-Based Audit Framework for Decision Sensitivity in LLM Strategic Decision Support* (under review). This repository is the analysis code and scenario pack behind that study.
+The associated manuscript is *A Framework for Evaluating Decision Sensitivity in LLM Strategic Recommendations: Evidence from Automotive R&D Scenarios*. This repository is the analysis code and scenario pack behind that study.
 
 ## What the benchmark does
 
