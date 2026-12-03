@@ -1,15 +1,15 @@
 # llm-strategy-benchmark
 
-A scenario-based benchmark for measuring **decision sensitivity** in large language models used for strategic R&D decision support.
+A benchmark for evaluating large language model recommendations on strategic R&D decisions when no gold-standard answer exists.
 
-Most LLM evaluations certify a single answer under a fixed prompt. This project holds a strategic dilemma and a closed menu of strategy archetypes constant, then measures how recommendations and rationales shift when only semantic context, firm identity (Generic vs. Specific), or decoding settings change. The intended use is pre-deployment audit: profile a model on realistic prompt variation before it is used in organizational strategy work.
+Large language models are increasingly used in decision support, but a strategic recommendation cannot be scored for accuracy. A plausible recommendation does not show that the model responds when decision-relevant information changes, or that it stays stable when only the firm name changes. This repository fixes six historically grounded automotive R&D dilemmas and seven strategy options, then varies opportunity and constraint signals, numerical values, and firm identity. It compares both the strategies selected and the rationales given for the same choice. The intended use is a check of a model configuration before deployment, rather than a single score.
 
 The associated manuscript is *A Framework for Evaluating Decision Sensitivity in LLM Strategic Recommendations: Evidence from Automotive R&D Scenarios*. This repository is the analysis code and scenario pack behind that study.
 
 ## What the benchmark does
 
 - Six historically grounded R&D scenarios, each with a fixed dilemma and a closed strategy menu.
-- Two firm-identity framings: **Generic** (unnamed firm) and **Specific** (Tesla).
+- Two firm-identity framings: Generic (unnamed firm) and Specific (Tesla).
 - Three context variants on top of a base prompt: constraint, opportunity, and numerical perturbation.
 - Repeated inference across open-weight models and temperatures (`0.0`, `0.7`).
 - Metrics for context shift, firm-identity shift, context–identity moderation, and matched-choice rationale divergence.
